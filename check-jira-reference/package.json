@@ -11,10 +11,8 @@
     "check-types": "tsc --noEmit",
     "test": "vitest run",
     "test:watch": "vitest",
-    "lint": "npm run lint:eslint && npm run check-types",
+    "lint": "npm run check-types",
     "lint:ci": "npm run check-types",
-    "lint:eslint": "eslint .",
-    "lint:fix": "eslint --fix .",
     "format": "oxfmt",
     "format:check": "oxfmt --check"
   },

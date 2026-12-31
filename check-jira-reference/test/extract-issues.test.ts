@@ -6,7 +6,6 @@ import {
 } from "../src/parsers/extract-issues.js";
 
 describe("extract-issues", () => {
-  // eslint-disable-next-line sonarjs/super-linear-regex -- Matches the action's default Jira pattern; no untrusted input in tests
   const defaultPattern = /[A-Z][A-Z0-9]+-\d+/gi;
 
   describe("extractIssuesFromText", () => {
