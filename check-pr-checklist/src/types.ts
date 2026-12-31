@@ -36,7 +36,12 @@ export interface IndicatorMarker {
 
 /** Line type tag. */
 export type LineType =
-  "blank" | "checkbox" | "heading" | "hr" | "indicator" | "other";
+  | "blank"
+  | "checkbox"
+  | "heading"
+  | "hr"
+  | "indicator"
+  | "other";
 
 /**
  * Line types that terminate a checkbox block. Non-checkbox lines whose type is NOT
