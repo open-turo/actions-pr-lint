@@ -15,8 +15,8 @@
     "lint:ci": "npm run check-types",
     "lint:eslint": "eslint .",
     "lint:fix": "eslint --fix .",
-    "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format": "oxfmt",
+    "format:check": "oxfmt --check"
   },
   "dependencies": {
     "@actions/core": "3.0.1",

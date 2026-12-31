@@ -14,6 +14,8 @@ export default [
         "error",
         { packageDir: [path.resolve("."), path.resolve("..")] },
       ],
+      // Formatting moves to oxfmt (RFC-502).
+      "prettier/prettier": "off",
     },
   },
 ];
